@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+    <meta http-equiv="X-UA-compatible" content="ie=edge">
+    <title>Dashboard - Manchola Sport</title>
+    <meta name="description" content="Sistema de inventario para tienda deportiva">
+    <meta name="keywords" content="inventario, tienda deportiva, sistema de inventario, manchola sport">
+    <meta name="author" content="Juan David Manchola">
+    <link rel="shortcut icon" href="img/icon.png" sizes="16x16">
+    <link rel="stylesheet" href="css/default.css" type="text/css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>Manchola Sport</h1>
+        <p>Sistema de Gestión de Inventario</p>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Statistics Cards -->
+        <div class="stats-grid">
+            <div class="stat-card primary">
+                <div class="value">156</div>
+                <div class="label">Productos Totales</div>
+            </div>
+
+            <div class="stat-card success">
+                <div class="value">2.4M</div>
+                <div class="label">Ingresos Este Mes</div>
+            </div>
+
+            <div class="stat-card warning">
+                <div class="value">18</div>
+                <div class="label">Productos Bajo Stock</div>
+            </div>
+
+            <div class="stat-card danger">
+                <div class="value">42</div>
+                <div class="label">Pedidos Pendientes</div>
+            </div>
+        </div>
+
+        <!-- Add Product Section -->
+        <div class="section">
+            <h2>Agregar Nuevo Producto</h2>
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="product-name">Nombre del Producto</label>
+                        <input type="text" id="product-name" placeholder="Ej: Balón de fútbol profesional" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Categoría</label>
+                        <select id="category" required>
+                            <option value="">Selecciona una categoría</option>
+                            <option value="balones">Balones</option>
+                            <option value="ropa">Ropa Deportiva</option>
+                            <option value="calzado">Calzado</option>
+                            <option value="accesorios">Accesorios</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="quantity">Cantidad en Stock</label>
+                        <input type="number" id="quantity" placeholder="Cantidad" min="0" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Precio ($)</label>
+                        <input type="number" id="price" placeholder="Precio" min="0" step="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="supplier">Proveedor</label>
+                        <input type="text" id="supplier" placeholder="Nombre del proveedor" required>
+                    </div>
+                </div>
+
+                <div class="btn-group">
+                    <button type="submit" class="btn-primary">Agregar Producto</button>
+                    <button type="reset" class="btn-warning">Limpiar</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Products List Section -->
+        <div class="section">
+            <h2>Inventario de Productos</h2>
+            
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active">Todos</button>
+                <button class="filter-btn">Balones</button>
+                <button class="filter-btn">Calzado</button>
+                <button class="filter-btn">Ropa Deportiva</button>
+                <button class="filter-btn">Accesorios</button>
+            </div>
+
+            <!-- Balones Section -->
+            <div class="category-section">
+                <h3 class="category-title">Balones</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Precio</th>
+                            <th>Proveedor</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Balón de Fútbol Profesional</strong></td>
+                            <td>45</td>
+                            <td>$45,000</td>
+                            <td>Nike Sports</td>
+                            <td><span class="badge badge-success">En Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-warning btn-sm">Editar</button>
+                                    <button class="btn-danger btn-sm">Eliminar</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Calzado Section -->
+            <div class="category-section">
+                <h3 class="category-title">Calzado</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Precio</th>
+                            <th>Proveedor</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Zapatillas Deportivas Premium</strong></td>
+                            <td>12</td>
+                            <td>$89,500</td>
+                            <td>Adidas International</td>
+                            <td><span class="badge badge-warning">Bajo Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-warning btn-sm">Editar</button>
+                                    <button class="btn-danger btn-sm">Eliminar</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Ropa Deportiva Section -->
+            <div class="category-section">
+                <h3 class="category-title">Ropa Deportiva</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Precio</th>
+                            <th>Proveedor</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Camiseta Técnica Deportiva</strong></td>
+                            <td>78</td>
+                            <td>$35,000</td>
+                            <td>Puma Colombia</td>
+                            <td><span class="badge badge-success">En Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-warning btn-sm">Editar</button>
+                                    <button class="btn-danger btn-sm">Eliminar</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Accesorios Section -->
+            <div class="category-section">
+                <h3 class="category-title">Accesorios</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Cantidad</th>
+                            <th>Precio</th>
+                            <th>Proveedor</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Banda Elástica de Resistencia</strong></td>
+                            <td>5</td>
+                            <td>$12,000</td>
+                            <td>Body Tech</td>
+                            <td><span class="badge badge-danger">Stock Crítico</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-warning btn-sm">Editar</button>
+                                    <button class="btn-danger btn-sm">Eliminar</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Botella Deportiva 1L</strong></td>
+                            <td>125</td>
+                            <td>$25,000</td>
+                            <td>Hydro Sports</td>
+                            <td><span class="badge badge-success">En Stock</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-warning btn-sm">Editar</button>
+                                    <button class="btn-danger btn-sm">Eliminar</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
