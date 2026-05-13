@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.bg{
+    background:#f4f6f9;
+}
+
+.form-container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.form-box{
+    background:white;
+    width:350px;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-box h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0d6efd;
+}
+
+.form-box input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.form-box button{
+    width:100%;
+    padding:12px;
+    background:#0d6efd;
+    border:none;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.form-box button:hover{
+    background:#084298;
+}
+
+.form-box p{
+    text-align:center;
+    margin-top:15px;
+}
+
+.form-box a{
+    text-decoration:none;
+    color:#0d6efd;
+}
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+    width:250px;
+    background:#0d1b2a;
+    color:white;
+    padding:30px 20px;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:15px;
+    margin-bottom:10px;
+    background:#1b263b;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.sidebar ul li:hover{
+    background:#415a77;
+}
+
+.main-content{
+    flex:1;
+    padding:30px;
+    background:#f4f6f9;
+}
+
+.table-section{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+.table-section h2{
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#0d6efd;
+    color:white;
+}
+
+th, td{
+    padding:15px;
+    text-align:left;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f1f1f1;
+}
+
+.form-product{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.form-product input{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+.form-product button{
+    padding:10px 15px;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.btn-delete{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 10px;
+    border-radius:5px;
+    cursor:pointer;
+}

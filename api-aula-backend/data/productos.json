@@ -1,0 +1,7 @@
+[ {
+  "id" : 1,
+  "nombre" : "Balon De Futbol",
+  "categoria" : "deportes",
+  "precio" : 150000.0,
+  "stock" : 16
+} ]

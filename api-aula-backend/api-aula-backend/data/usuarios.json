@@ -1,0 +1,41 @@
+[ {
+  "id" : 1,
+  "nombre" : "Diego Alejandro Herrera Puentes ",
+  "correo" : "diegoherrera@gmail.com",
+  "edad" : 21,
+  "rol" : "ADMIN",
+  "estado" : "ACTIVO",
+  "contrasena" : "admin123"
+}, {
+  "id" : 2,
+  "nombre" : "Diego fernando vargas ",
+  "correo" : "diegofernandovargas@hotmail.com",
+  "edad" : 30,
+  "rol" : "USUARIO",
+  "estado" : "ACTIVO",
+  "contrasena" : "diego123"
+}, {
+  "id" : 3,
+  "nombre" : "Maria puentes ",
+  "correo" : "mariapuentes02@gmail.com",
+  "edad" : 19,
+  "rol" : "USUARIO",
+  "estado" : "ACTIVO",
+  "contrasena" : "maria123"
+}, {
+  "id" : 4,
+  "nombre" : "Camila Herrera ",
+  "correo" : "camilaherrera@hotmail.com",
+  "edad" : 25,
+  "rol" : "USUARIO",
+  "estado" : "ACTIVO",
+  "contrasena" : "camila123"
+}, {
+  "id" : 5,
+  "nombre" : "jose cuellar",
+  "correo" : "josecuellar@gmail.com",
+  "edad" : 20,
+  "rol" : "USUARIO",
+  "estado" : "ACTIVO",
+  "contrasena" : "jose12345678"
+} ]

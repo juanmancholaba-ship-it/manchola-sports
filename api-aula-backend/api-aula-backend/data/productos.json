@@ -1,0 +1,56 @@
+[ {
+  "id" : 1,
+  "nombre" : "Balon",
+  "categoria" : "Deportes",
+  "precio" : 12.2,
+  "stock" : 24
+}, {
+  "id" : 2,
+  "nombre" : "Balon de Baloncesto",
+  "categoria" : "Deportes",
+  "precio" : 350.0,
+  "stock" : 5
+}, {
+  "id" : 3,
+  "nombre" : "Zapatillas deportivas",
+  "categoria" : "Deportes",
+  "precio" : 35.99,
+  "stock" : 45
+}, {
+  "id" : 5,
+  "nombre" : "camiseta",
+  "categoria" : "Ropa",
+  "precio" : 34.2,
+  "stock" : 20
+}, {
+  "id" : 6,
+  "nombre" : "Pantalones",
+  "categoria" : "Ropa",
+  "precio" : 45.0,
+  "stock" : 15
+}, {
+  "id" : 7,
+  "nombre" : "Chaqueta Deportiva",
+  "categoria" : "Ropa",
+  "precio" : 60.0,
+  "stock" : 10
+}, {
+  "id" : 8,
+  "nombre" : "Balon de Rugby",
+  "categoria" : "Deportes",
+  "precio" : 1200.0,
+  "stock" : 8
+}, {
+  "id" : 9,
+  "nombre" : "Raqueta de tenis",
+  "categoria" : "Deportes",
+  "precio" : 800.0,
+  "stock" : 12
+}, {
+  "id" : 10,
+  "nombre" : "Balon de tenis",
+  "categoria" : "Deportes",
+  "precio" : 500.0,
+  "stock" : 20
+}
+]

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2>SportStock</h2>
+
+            <ul>
+                <li>Inicio</li>
+                <li>Inventario</li>
+                <li>Productos</li>
+                <li>Ventas</li>
+                <li>Usuarios</li>
+                <li onclick="logout()">Cerrar sesión</li>
+            </ul>
+
+        </aside>
+
+        <!-- CONTENIDO -->
+
+        <main class="main-content">
+
+            <header>
+                <h1>Dashboard Deportivo</h1>
+            </header>
+
+            <!-- FORMULARIO PRODUCTOS -->
+
+            <section class="table-section">
+
+                <h2>Agregar Producto</h2>
+
+                <div class="form-product">
+
+                    <input type="text" id="nombreProducto" placeholder="Nombre">
+
+                    <input type="text" id="categoriaProducto" placeholder="Categoría">
+
+                    <input type="number" id="stockProducto" placeholder="Stock">
+
+                    <input type="number" id="precioProducto" placeholder="Precio">
+
+                    <button onclick="guardarProducto()">
+                        Guardar Producto
+                    </button>
+
+                </div>
+
+            </section>
+
+            <br>
+
+            <!-- TABLA -->
+
+            <section class="table-section">
+
+                <h2>Inventario</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>ID</th>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Stock</th>
+                            <th>Precio</th>
+                            <th>Acciones</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="listaProductos">
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script>
+
+        const usuario = localStorage.getItem("usuario");
+
+        if(!usuario){
+
+            window.location.href = "login.html";
+        }
+
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
